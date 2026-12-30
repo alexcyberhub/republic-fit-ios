@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "dev": "ID-DEL-PROYECTO-DEV",
+    "prod": "ID-DEL-PROYECTO-PROD"
+  }
+}

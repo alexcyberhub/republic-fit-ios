@@ -1,0 +1,10 @@
+rules_version = '2';
+
+// Reglas de seguridad de Storage. Todo cerrado hasta la Fase 2 (imágenes).
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
