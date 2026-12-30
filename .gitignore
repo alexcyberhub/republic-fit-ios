@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Firebase / Node
+backend/functions/node_modules/
+backend/functions/lib/
+backend/.firebaserc
+backend/*-debug.log
+backend/.firebase/
+*.local
+
+# Llaves y secretos: nunca en el repo
+*.p8
+*.p12
+*.mobileprovision
+.env
+.env.*
